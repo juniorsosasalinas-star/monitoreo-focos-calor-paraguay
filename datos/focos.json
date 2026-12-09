@@ -1,6 +1,27 @@
 {
-  "actualizado_utc": "2026-12-09T00:44:19.873373+00:00",
+  "actualizado_utc": "2026-12-09T12:43:12.192994+00:00",
   "area": "Paraguay y zonas limítrofes (consulta preliminar)",
-  "total_detecciones": 0,
-  "detecciones": []
+  "total_detecciones": 2,
+  "detecciones": [
+    {
+      "lat": -27.58201,
+      "lon": -62.30696,
+      "fecha": "2026-12-09",
+      "hora_utc": "529",
+      "frp": "0.76",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -27.27425,
+      "lon": -60.95913,
+      "fecha": "2026-12-09",
+      "hora_utc": "529",
+      "frp": "1.13",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    }
+  ]
 }
