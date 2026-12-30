@@ -1,6 +1,87 @@
 {
-  "actualizado_utc": "2026-12-30T03:29:31.176975+00:00",
+  "actualizado_utc": "2026-12-30T11:49:13.727867+00:00",
   "area": "Paraguay y zonas limítrofes (consulta preliminar)",
-  "total_detecciones": 0,
-  "detecciones": []
+  "total_detecciones": 8,
+  "detecciones": [
+    {
+      "lat": -21.49136,
+      "lon": -55.82335,
+      "fecha": "2026-12-30",
+      "hora_utc": "450",
+      "frp": "1.07",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -21.076,
+      "lon": -57.45876,
+      "fecha": "2026-12-30",
+      "hora_utc": "450",
+      "frp": "1.36",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.0273,
+      "lon": -57.18676,
+      "fecha": "2026-12-30",
+      "hora_utc": "450",
+      "frp": "2.69",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -24.70539,
+      "lon": -54.92062,
+      "fecha": "2026-12-30",
+      "hora_utc": "453",
+      "frp": "1.12",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -21.43007,
+      "lon": -54.5074,
+      "fecha": "2026-12-30",
+      "hora_utc": "351",
+      "frp": "11.7",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -21.42505,
+      "lon": -54.50621,
+      "fecha": "2026-12-30",
+      "hora_utc": "351",
+      "frp": "15.32",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -21.4234,
+      "lon": -54.50545,
+      "fecha": "2026-12-30",
+      "hora_utc": "351",
+      "frp": "2.77",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -20.0306,
+      "lon": -57.1874,
+      "fecha": "2026-12-30",
+      "hora_utc": "533",
+      "frp": "3.25",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    }
+  ]
 }
