@@ -1,8 +1,48 @@
 {
-  "actualizado_utc": "2026-12-31T16:21:18.578411+00:00",
+  "actualizado_utc": "2026-12-31T22:38:35.636922+00:00",
   "area": "Paraguay y zonas limítrofes (consulta preliminar)",
-  "total_detecciones": 4,
+  "total_detecciones": 8,
   "detecciones": [
+    {
+      "lat": -27.31673,
+      "lon": -61.82784,
+      "fecha": "2026-12-31",
+      "hora_utc": "1700",
+      "frp": "2.85",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -26.26707,
+      "lon": -61.83504,
+      "fecha": "2026-12-31",
+      "hora_utc": "1840",
+      "frp": "4.37",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -26.19131,
+      "lon": -62.56432,
+      "fecha": "2026-12-31",
+      "hora_utc": "1840",
+      "frp": "7.15",
+      "confianza": "l",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -26.19007,
+      "lon": -62.56314,
+      "fecha": "2026-12-31",
+      "hora_utc": "1840",
+      "frp": "7.27",
+      "confianza": "l",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
     {
       "lat": -20.2362,
       "lon": -54.38986,
