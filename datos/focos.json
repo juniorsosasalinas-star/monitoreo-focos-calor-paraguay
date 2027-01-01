@@ -1,6 +1,17 @@
 {
-  "actualizado_utc": "2027-01-01T03:46:03.607357+00:00",
+  "actualizado_utc": "2027-01-01T12:43:26.850899+00:00",
   "area": "Paraguay y zonas limítrofes (consulta preliminar)",
-  "total_detecciones": 0,
-  "detecciones": []
+  "total_detecciones": 1,
+  "detecciones": [
+    {
+      "lat": -19.8646,
+      "lon": -54.46508,
+      "fecha": "2027-01-01",
+      "hora_utc": "455",
+      "frp": "0.42",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    }
+  ]
 }
